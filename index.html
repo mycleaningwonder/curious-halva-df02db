@@ -23,11 +23,11 @@
   <!-- X/Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Cleaning Wonder | Luxury Home Cleaning in the DMV" />
-  <meta name="twitter:description" content="Luxury-level maid service, deep cleaning, move-out cleaning, and Airbnb turnovers across Northern Virginia, Montgomery County, and Washington, DC." />
+  <meta name="twitter:description" content="Luxury-level maid service, deep cleaning, move-out cleaning and Airbnb turnovers across Fairfax, Arlington, Falls Church, Washington, DC and Montgomery County, MD." />
   <meta name="twitter:image" content="https://www.mycleaningwonder.com/hero-bedroom.jpg" />
   <meta name="twitter:image:alt" content="Bright luxury bedroom after professional cleaning by Cleaning Wonder" />
 
-  <link rel="preload" as="image" href="hero-bedroom.webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="/hero-bedroom.webp" type="image/webp" fetchpriority="high" />
   <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
   <!-- Fonts -->
@@ -39,645 +39,184 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="alternate icon" type="image/svg+xml" href="/favicon.svg">
 
-  <style>
-    :root{
-      --bg:#fffdf9;
-      --paper:#ffffff;
-      --ink:#0f172a;
-      --muted:#475569;
-      --navy:#0b2a3b;
-      --navy-2:#10384f;
-      --gold:#d8b15c;
-      --gold-2:#c79a3e;
-      --shadow:0 18px 50px rgba(2,8,23,.10);
-      --shadow-soft:0 10px 30px rgba(2,8,23,.08);
-      --r-xl:24px;
-      --r-lg:18px;
-      --r-md:14px;
-      --max:1140px;
-    }
+  <link rel="stylesheet" href="/styles.css" />
 
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{
-      margin:0;
-      --line:rgba(15,23,42,.10);
-      font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      color:var(--ink);
-      background:
-        radial-gradient(900px 450px at 75% -80px, rgba(216,177,92,.25), transparent 65%),
-        radial-gradient(850px 430px at 15% -60px, rgba(11,42,59,.12), transparent 60%),
-        var(--bg);
-      line-height:1.5;
-      -webkit-font-smoothing:antialiased;
-      text-rendering:optimizeLegibility;
-    }
-
-    a{color:inherit; text-decoration:none}
-    img{max-width:100%; display:block}
-    .wrap{max-width:var(--max); margin:0 auto; padding:0 18px}
-
-    /* Header */
-    header{
-      position:sticky; top:0; z-index:50;
-      background:rgba(255,253,249,.86);
-      backdrop-filter:blur(10px);
-      border-bottom:1px solid var(--line);
-    }
-    .topbar{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:14px;
-      padding:14px 0;
-    }
-    .brand{
-      display:flex; align-items:center; gap:12px; min-width:240px;
-    }
-    .badge{
-      width:40px; height:40px; border-radius:999px;
-      background:linear-gradient(180deg, rgba(216,177,92,.30), rgba(216,177,92,.08));
-      border:1px solid rgba(216,177,92,.45);
-      display:grid; place-items:center;
-      box-shadow:0 10px 24px rgba(199,154,62,.18);
-      flex:0 0 auto;
-      font-size:18px;
-    }
-    .brand-text{display:flex; flex-direction:column; line-height:1.05}
-    .logo{
-      font-family:Allura, cursive;
-      font-size:34px;
-      color:var(--navy);
-      letter-spacing:.2px;
-      margin-top:-2px;
-      white-space:nowrap;
-    }
-    .sublogo{
-      font-size:12px;
-      letter-spacing:.22em;
-      text-transform:uppercase;
-      color:rgba(11,42,59,.70);
-      font-weight:700;
-      margin-top:2px;
-    }
-
-    nav{
-      display:flex;
-      align-items:center;
-      gap:18px;
-      flex-wrap:wrap;
-      justify-content:center;
-    }
-    .navlink{
-      font-weight:700;
-      color:rgba(11,42,59,.82);
-      padding:10px 10px;
-      border-radius:12px;
-    }
-    .navlink:hover{background:rgba(11,42,59,.06)}
-
-    .header-cta{
-      display:flex; align-items:center; gap:10px; flex-wrap:nowrap;
-    }
-    .phone-pill{
-      display:flex; align-items:center; gap:10px;
-      padding:10px 12px;
-      border-radius:999px;
-      background:rgba(255,255,255,.85);
-      border:1px solid var(--line);
-      box-shadow:var(--shadow-soft);
-      font-weight:800;
-      color:var(--navy);
-      white-space:nowrap;
-    }
-    .phone-pill small{
-      display:inline-block;
-      font-weight:800;
-      color:rgba(11,42,59,.75);
-      letter-spacing:.02em;
-    }
-    .btn{
-      display:inline-flex; align-items:center; justify-content:center;
-      gap:10px;
-      padding:12px 16px;
-      border-radius:999px;
-      border:1px solid transparent;
-      font-weight:900;
-      letter-spacing:.01em;
-      cursor:pointer;
-      user-select:none;
-      transition:transform .08s ease, box-shadow .12s ease, background .12s ease;
-      white-space:nowrap;
-    }
-    .btn:active{transform:translateY(1px)}
-    .btn-primary{
-      background:linear-gradient(180deg, var(--gold), var(--gold-2));
-      color:#1a1a1a;
-      box-shadow:0 16px 38px rgba(199,154,62,.26);
-    }
-    .btn-primary:hover{box-shadow:0 22px 55px rgba(199,154,62,.30)}
-    .btn-ghost{
-      background:rgba(255,255,255,.85);
-      border-color:rgba(11,42,59,.18);
-      color:var(--navy);
-      box-shadow:var(--shadow-soft);
-    }
-    .btn-ghost:hover{background:#fff}
-
-    /* Hero */
-    .hero{padding:26px 0 10px}
-    .hero-grid{
-      display:grid;
-      grid-template-columns: 1.08fr .92fr;
-      gap:26px;
-      align-items:center;
-    }
-    .trustline{
-      display:inline-flex;
-      align-items:center;
-      gap:10px;
-      padding:10px 14px;
-      border-radius:999px;
-      background:rgba(255,255,255,.85);
-      border:1px solid var(--line);
-      box-shadow:var(--shadow-soft);
-      font-weight:800;
-      color:rgba(11,42,59,.86);
-      margin-bottom:12px;
-    }
-    .trustline .dot{
-      width:10px; height:10px; border-radius:999px;
-      background:linear-gradient(180deg, var(--gold), var(--gold-2));
-      box-shadow:0 0 0 6px rgba(216,177,92,.20);
-    }
-
-    h1{
-      font-family:"Playfair Display", serif;
-      margin:0 0 10px;
-      font-size:56px;
-      line-height:1.04;
-      letter-spacing:-.02em;
-      color:#0b1020;
-    }
-    .h1-accent{color:var(--gold-2)}
-    .lead{
-      margin:0 0 18px;
-      font-size:18px;
-      color:rgba(15,23,42,.78);
-      font-weight:600;
-      max-width:60ch;
-    }
-    .hero-actions{
-      display:flex; gap:12px; flex-wrap:wrap;
-      margin:10px 0 14px;
-    }
-    .mini-row{
-      display:flex;
-      flex-wrap:wrap;
-      gap:10px 18px;
-      margin-top:8px;
-      color:rgba(11,42,59,.78);
-      font-weight:800;
-    }
-    .mini-row b{color:var(--navy)}
-    .mini-row .sep{opacity:.45}
-
-    /* Trust bar under hero */
-    .trustbar{
-      display:grid;
-      grid-template-columns:repeat(4,1fr);
-      gap:12px;
-      margin-top:16px;
-    }
-    .trustcard{
-      background:rgba(255,255,255,.88);
-      border:1px solid var(--line);
-      border-radius:16px;
-      padding:12px 12px;
-      box-shadow:var(--shadow-soft);
-      display:flex;
-      gap:10px;
-      align-items:flex-start;
-      min-height:72px;
-    }
-    .trusticon{
-      width:34px; height:34px; border-radius:12px;
-      background:linear-gradient(180deg, rgba(11,42,59,.10), rgba(11,42,59,.04));
-      border:1px solid rgba(11,42,59,.12);
-      display:grid; place-items:center;
-      flex:0 0 auto;
-      font-size:16px;
-    }
-    .trustcard h3{
-      margin:0;
-      font-size:14px;
-      letter-spacing:.01em;
-      font-weight:900;
-      color:rgba(11,42,59,.92);
-    }
-    .trustcard p{
-      margin:2px 0 0;
-      font-size:12px;
-      font-weight:700;
-      color:rgba(71,85,105,.88);
-    }
-
-    /* About section */
-    .about-media{
-      display:grid;
-      grid-template-columns:.9fr 1.1fr;
-      gap:16px;
-      align-items:center;
-    }
-    .about-media .about-photo{
-      width:100%;
-      height:260px;
-      object-fit:cover;
-      border-radius:18px;
-      border:1px solid rgba(15,23,42,.08);
-      display:block;
-    }
-    .about-trustbar{grid-template-columns:repeat(2,1fr); margin-top:0}
-
-    /* Hero image card */
-    .hero-media{
-      background:rgba(255,255,255,.88);
-      border:1px solid var(--line);
-      border-radius:var(--r-xl);
-      box-shadow:var(--shadow);
-      padding:12px;
-    }
-    .hero-media figure{margin:0}
-    .hero-media img{
-      width:100%;
-      height:360px;
-      object-fit:cover;
-      border-radius:18px;
-      border:1px solid rgba(15,23,42,.08);
-    }
-    .hero-caption{
-      display:flex;
-      justify-content:space-between;
-      gap:10px;
-      padding:10px 6px 0;
-      font-weight:800;
-      color:rgba(11,42,59,.70);
-      font-size:13px;
-    }
-
-    /* Sections */
-    section{padding:34px 0}
-    .section-head{
-      display:flex;
-      align-items:flex-end;
-      justify-content:space-between;
-      gap:14px;
-      margin-bottom:14px;
-    }
-    .eyebrow{
-      text-transform:uppercase;
-      letter-spacing:.25em;
-      font-weight:900;
-      color:rgba(11,42,59,.62);
-      font-size:12px;
-    }
-    h2{
-      font-family:"Playfair Display", serif;
-      font-size:38px;
-      margin:6px 0 0;
-      line-height:1.1;
-      color:#0b1020;
-      letter-spacing:-.02em;
-    }
-    .subhead{
-      margin:0;
-      font-weight:700;
-      color:rgba(71,85,105,.86);
-      max-width:62ch;
-      font-size:15px;
-    }
-
-    /* Service cards grid (WRAP FIX) */
-    .grid{
-      display:grid;
-      grid-template-columns:repeat(3, minmax(0, 1fr));
-      gap:16px;
-      align-items:stretch;
-    }
-    .card{
-      background:rgba(255,255,255,.92);
-      border:1px solid var(--line);
-      border-radius:20px;
-      box-shadow:var(--shadow-soft);
-      overflow:hidden; /* ensures image + content never overflow (wrap fix) */
-      display:flex;
-      flex-direction:column;
-      min-width:0; /* critical for text wrapping in grid */
-    }
-    .card img{
-      width:100%;
-      height:170px;
-      object-fit:cover;
-      border-bottom:1px solid rgba(15,23,42,.08);
-      background:rgba(15,23,42,.04);
-    }
-    .card .body{
-      padding:14px 14px 12px;
-      display:flex;
-      flex-direction:column;
-      gap:8px;
-      min-width:0;
-    }
-    .card h3{
-      margin:0;
-      font-size:16px;
-      font-weight:900;
-      color:rgba(11,42,59,.92);
-      letter-spacing:.01em;
-    }
-    .card p{
-      margin:0;
-      color:rgba(71,85,105,.92);
-      font-weight:650;
-      font-size:13px;
-      line-height:1.45;
-      word-break:break-word; /* wrap fix */
-      overflow-wrap:anywhere; /* wrap fix */
-    }
-    .chips{
-      display:flex; flex-wrap:wrap; gap:8px;
-      margin-top:2px;
-    }
-    .chip{
-      padding:7px 10px;
-      border-radius:999px;
-      border:1px solid rgba(11,42,59,.14);
-      background:rgba(11,42,59,.05);
-      font-size:12px;
-      font-weight:900;
-      color:rgba(11,42,59,.82);
-      white-space:nowrap;
-    }
-
-    /* Service Area pills (short + show more) */
-    .pillbox{
-      background:rgba(255,255,255,.92);
-      border:1px solid var(--line);
-      border-radius:22px;
-      box-shadow:var(--shadow-soft);
-      padding:16px;
-    }
-    .pillgrid{
-      display:flex; flex-wrap:wrap; gap:10px;
-      margin-top:12px;
-    }
-    .pill{
-      padding:9px 12px;
-      border-radius:999px;
-      background:rgba(216,177,92,.14);
-      border:1px solid rgba(216,177,92,.40);
-      font-weight:900;
-      color:rgba(11,42,59,.92);
-      font-size:12px;
-      white-space:nowrap;
-    }
-    .pill.more{
-      background:rgba(11,42,59,.06);
-      border-color:rgba(11,42,59,.14);
-      cursor:pointer;
-    }
-    .moreCities{display:none}
-    .moreCities.show{display:flex}
-
-    /* Booking */
-    .booking-shell{
-      background:rgba(255,255,255,.92);
-      border:1px solid var(--line);
-      border-radius:24px;
-      box-shadow:var(--shadow);
-      overflow:hidden;
-    }
-    .booking-head{
-      padding:16px 16px 12px;
-      border-bottom:1px solid rgba(15,23,42,.08);
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:12px;
-      flex-wrap:wrap;
-    }
-    .booking-head .left{min-width:240px}
-    .booking-title{
-      margin:0;
-      font-weight:950;
-      letter-spacing:-.01em;
-      color:rgba(11,42,59,.95);
-      font-size:18px;
-    }
-    .booking-sub{
-      margin:2px 0 0;
-      color:rgba(71,85,105,.86);
-      font-weight:700;
-      font-size:13px;
-    }
-
-    /* IMPORTANT: iframe scroll fix */
-    .iframe-wrap{
-      padding:0;
-      margin:0;
-      height:auto;
-      background:#fff;
-    }
-    iframe{
-      width:100%;
-      border:0;
-      display:block;
-      height:2400px;              /* big enough so most users can scroll page normally */
-      max-height:none;
-    }
-
-    /* FAQ */
-    .faq{
-      background:rgba(255,255,255,.92);
-      border:1px solid var(--line);
-      border-radius:22px;
-      box-shadow:var(--shadow-soft);
-      overflow:hidden;
-    }
-    .faq details{border-top:1px solid rgba(15,23,42,.08)}
-    .faq details:first-child{border-top:0}
-    .faq summary{
-      list-style:none;
-      cursor:pointer;
-      padding:14px 14px;
-      font-weight:900;
-      color:rgba(11,42,59,.92);
-      display:flex;
-      justify-content:space-between;
-      align-items:center;
-      gap:14px;
-    }
-    .faq summary::-webkit-details-marker{display:none}
-    .faq .answer{
-      padding:0 14px 14px;
-      color:rgba(71,85,105,.92);
-      font-weight:650;
-      font-size:13px;
-      line-height:1.5;
-    }
-
-    /* Footer */
-    footer{
-      padding:28px 0 38px;
-      border-top:1px solid var(--line);
-      color:rgba(71,85,105,.85);
-      font-weight:700;
-      font-size:13px;
-    }
-    .footgrid{
-      display:grid;
-      grid-template-columns:1.1fr .9fr;
-      gap:16px;
-      align-items:start;
-    }
-    .footbox{
-      background:rgba(255,255,255,.70);
-      border:1px solid rgba(15,23,42,.08);
-      border-radius:18px;
-      padding:14px;
-      box-shadow:var(--shadow-soft);
-    }
-    .footbox h4{
-      margin:0 0 8px;
-      color:rgba(11,42,59,.92);
-      font-weight:950;
-      font-size:14px;
-    }
-    .footlinks{display:flex; flex-wrap:wrap; gap:10px}
-    .footlinks a{
-      padding:8px 10px;
-      border-radius:999px;
-      background:rgba(11,42,59,.06);
-      border:1px solid rgba(11,42,59,.12);
-      font-weight:900;
-    }
-
-    /* Floating mobile CTA */
-    .float-cta{
-      position:fixed;
-      right:14px;
-      bottom:14px;
-      z-index:60;
-      display:flex;
-      gap:10px;
-      align-items:center;
-    }
-    .float-cta a{
-      border-radius:999px;
-      padding:12px 14px;
-      font-weight:950;
-      border:1px solid transparent;
-      box-shadow:0 16px 40px rgba(2,8,23,.18);
-    }
-    .float-call{background:rgba(255,255,255,.92); border-color:rgba(11,42,59,.18); color:var(--navy)}
-    .float-book{background:linear-gradient(180deg,var(--gold),var(--gold-2)); color:#1a1a1a}
-    .float-cta{display:none}
-
-    /* Responsive */
-    @media (max-width: 980px){
-      .hero-grid{grid-template-columns:1fr; gap:16px}
-      .about-media{grid-template-columns:1fr}
-      h1{font-size:46px}
-      .trustbar{grid-template-columns:repeat(2,1fr)}
-      .grid{grid-template-columns:repeat(2, minmax(0, 1fr))}
-      .topbar{gap:10px}
-      nav{display:none} /* declutter top on smaller screens */
-      .brand{min-width:auto}
-    }
-    @media (max-width: 640px){
-      .logo{font-size:30px}
-      .sublogo{font-size:11px}
-      h1{font-size:40px}
-      .lead{font-size:16px; font-weight:650}
-      .hero-media img{height:260px}
-      .grid{grid-template-columns:1fr}
-      .trustbar{grid-template-columns:1fr}
-      .phone-pill{display:none} /* show float CTA instead */
-      .header-cta .btn-ghost{display:none}
-      .float-cta{display:flex}
-      .btn{padding:14px 16px; font-size:15px}
-      .card h3{font-size:17px}
-      .card p{font-size:14px}
-      iframe{height:2600px} /* give booking more room on phones */
-    }
-
-    /* Accessibility */
-    :focus-visible{outline:3px solid rgba(216,177,92,.70); outline-offset:2px; border-radius:10px}
-    .sr-only{
-      position:absolute; width:1px; height:1px; padding:0; margin:-1px;
-      overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;
-    }
-  </style>
-
-  <!-- LocalBusiness + Service schema -->
+  <!-- Structured data -->
   <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"LocalBusiness",
-    "name":"Cleaning Wonder",
-    "url":"https://www.mycleaningwonder.com/",
-    "telephone":"+1-240-725-4123",
-    "email":"mycleaningwonder@gmail.com",
-    "image":"https://www.mycleaningwonder.com/hero-bedroom.webp",
-    "areaServed":[
-      "Fairfax County, VA",
-      "Arlington, VA",
-      "Falls Church, VA",
-      "Washington, DC",
-      "Bethesda, MD",
-      "Chevy Chase, MD",
-      "Potomac, MD",
-      "Rockville, MD",
-      "Gaithersburg, MD"
-    ],
-    "serviceType":[
-      "Maid Service",
-      "House Cleaning",
-      "Deep Cleaning",
-      "Move-In/Move-Out Cleaning",
-      "Airbnb Turnover Cleaning"
-    ]
-  }
-  </script>
-
-  <!-- FAQ schema -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"FAQPage",
-    "mainEntity":[
-      {
-        "@type":"Question",
-        "name":"Do you bring your own supplies and equipment?",
-        "acceptedAnswer":{"@type":"Answer","text":"Yes. Our cleaners arrive with professional supplies and tools. If you prefer specific products, tell us during booking and we’ll do our best to accommodate."}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.mycleaningwonder.com/#website",
+      "url": "https://www.mycleaningwonder.com/",
+      "name": "Cleaning Wonder",
+      "publisher": {
+        "@id": "https://www.mycleaningwonder.com/#business"
       },
-      {
-        "@type":"Question",
-        "name":"What areas do you serve?",
-        "acceptedAnswer":{"@type":"Answer","text":"We serve Fairfax County, Arlington, Falls Church, and Washington, DC. If you’re nearby, call or text and we’ll confirm availability."}
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.mycleaningwonder.com/#business",
+      "name": "Cleaning Wonder",
+      "url": "https://www.mycleaningwonder.com/",
+      "telephone": "+1-240-725-4123",
+      "email": "mycleaningwonder@gmail.com",
+      "image": "https://www.mycleaningwonder.com/hero-bedroom.jpg",
+      "description": "Luxury-level maid service, deep cleaning, move-in/move-out cleaning and Airbnb turnovers in Fairfax, Arlington, Falls Church, Washington, DC and Montgomery County, MD.",
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Fairfax County, VA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Arlington, VA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Falls Church, VA"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Washington, DC"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Montgomery County, MD"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Loudoun County, VA"
+        }
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Recurring Maid Service",
+            "url": "https://www.mycleaningwonder.com/recurring-maid-service/"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Deep Cleaning",
+            "url": "https://www.mycleaningwonder.com/deep-cleaning/"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Move-In / Move-Out Cleaning",
+            "url": "https://www.mycleaningwonder.com/move-out-cleaning/"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Airbnb Turnover Cleaning",
+            "url": "https://www.mycleaningwonder.com/airbnb-turnover-cleaning/"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Apartment & Condo Cleaning",
+            "url": "https://www.mycleaningwonder.com/apartment-condo-cleaning/"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Luxury Home Cleaning",
+            "url": "https://www.mycleaningwonder.com/luxury-home-cleaning/"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.mycleaningwonder.com/#webpage",
+      "url": "https://www.mycleaningwonder.com/",
+      "name": "Cleaning Wonder | Luxury Maid Service in Fairfax, Arlington & DC",
+      "isPartOf": {
+        "@id": "https://www.mycleaningwonder.com/#website"
       },
-      {
-        "@type":"Question",
-        "name":"Do you offer recurring cleaning?",
-        "acceptedAnswer":{"@type":"Answer","text":"Yes. Choose weekly, bi-weekly, or monthly cleaning for a consistent, hotel-clean feel."}
-      },
-      {
-        "@type":"Question",
-        "name":"How fast can I get a quote?",
-        "acceptedAnswer":{"@type":"Answer","text":"Fast. Book online in under a minute or call/text (240) 725-4123 for a quick estimate."}
+      "about": {
+        "@id": "https://www.mycleaningwonder.com/#business"
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you bring your own supplies and equipment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our cleaners arrive with professional supplies and tools. If you prefer specific products, tell us during booking and we’ll do our best to accommodate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What areas do you serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We serve Fairfax County, Arlington, Falls Church, Washington, DC and Montgomery County, MD, plus parts of Loudoun County. If you’re nearby, call or text and we’ll confirm availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer recurring cleaning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Choose weekly, bi-weekly, or monthly cleaning for a consistent, hotel-clean feel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast can I get a quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fast. Book online in under a minute or call/text (240) 725-4123 for a quick estimate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between deep cleaning and a standard clean?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A recurring visit maintains a home that is already in good shape. A deep cleaning takes longer and goes into more detail, which makes it the right first visit for homes that have not been cleaned recently."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you clean Airbnbs and short-term rentals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We offer turnover cleaning between guests. Tell us your check-in and check-out windows when you book."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer move-in and move-out cleaning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Move-in and move-out cleaning works best in an empty or nearly empty home. Book online or call/text for a quote."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 
@@ -685,7 +224,7 @@
   <header>
     <div class="wrap">
       <div class="topbar">
-        <a class="brand" href="#top" aria-label="Cleaning Wonder home">
+        <a class="brand" href="/" aria-label="Cleaning Wonder home">
           <div class="badge" aria-hidden="true">✨</div>
           <div class="brand-text">
             <div class="logo">Cleaning Wonder</div>
@@ -804,7 +343,7 @@
               <img src="service-standard.jpg" alt="Standard home cleaning service" width="900" height="600" loading="lazy">
             </picture>
             <div class="body">
-              <h3>Recurring Maid Service</h3>
+              <h3><a href="/recurring-maid-service/">Recurring Maid Service</a></h3>
               <p>Weekly, bi-weekly, or monthly home cleaning that stays consistent and stress-free.</p>
               <div class="chips">
                 <span class="chip">Kitchen + Baths</span>
@@ -820,7 +359,7 @@
               <img src="service-deep.jpg" alt="Deep cleaning service for a fresh reset" width="900" height="600" loading="lazy">
             </picture>
             <div class="body">
-              <h3>Deep Cleaning Reset</h3>
+              <h3><a href="/deep-cleaning/">Deep Cleaning Reset</a></h3>
               <p>A thorough top-to-bottom clean for first visits, seasonal resets, or homes that need extra detail.</p>
               <div class="chips">
                 <span class="chip">Detail Focus</span>
@@ -836,7 +375,7 @@
               <img src="service-moveout.jpg" alt="Move in and move out cleaning service" width="900" height="599" loading="lazy">
             </picture>
             <div class="body">
-              <h3>Move-In / Move-Out</h3>
+              <h3><a href="/move-out-cleaning/">Move-In / Move-Out</a></h3>
               <p>Ideal for empty or nearly empty homes. Great for tenants, landlords, and relocations.</p>
               <div class="chips">
                 <span class="chip">Make-Ready</span>
@@ -852,7 +391,7 @@
               <img src="service-airbnb.jpg" alt="Airbnb turnover cleaning for short-term rentals" width="900" height="506" loading="lazy">
             </picture>
             <div class="body">
-              <h3>Airbnb Turnovers</h3>
+              <h3><a href="/airbnb-turnover-cleaning/">Airbnb Turnovers</a></h3>
               <p>Reliable turnovers for short-term rentals. Clean, reset, and guest-ready for your next check-in.</p>
               <div class="chips">
                 <span class="chip">Guest-Ready</span>
@@ -869,7 +408,7 @@
               <img src="service-apartment.jpg" alt="Apartment and condo cleaning service" width="900" height="599" loading="lazy">
             </picture>
             <div class="body">
-              <h3>Apartments & Condos</h3>
+              <h3><a href="/apartment-condo-cleaning/">Apartments & Condos</a></h3>
               <p>Perfect for busy professionals. Clean lines, fresh surfaces, and a calm home base.</p>
               <div class="chips">
                 <span class="chip">High-Rise Friendly</span>
@@ -902,7 +441,7 @@
               <img src="service-luxuryhome.jpg" alt="Luxury home cleaning service for large and high-end homes" width="1200" height="690" loading="lazy">
             </picture>
             <div class="body">
-              <h3>Luxury Home Cleaning</h3>
+              <h3><a href="/luxury-home-cleaning/">Luxury Home Cleaning</a></h3>
               <p>A white-glove service tier for larger homes and high-end finishes that deserve extra care and attention.</p>
               <div class="chips">
                 <span class="chip">White-Glove</span>
@@ -955,14 +494,15 @@
             <div class="eyebrow">Service Areas</div>
             <h2>Serving Montgomery County, Fairfax County, Arlington, Falls Church & Washington, DC</h2>
           </div>
-          <p class="subhead">We serve major communities across Montgomery, Fairfax, Loudoun Counties plus Arlington, Falls Church, and DC. If you’re nearby, call or text and we’ll confirm availability.</p>
+          <p class="subhead">We serve major communities across Montgomery, Fairfax and Loudoun Counties plus Arlington, Falls Church, and DC. If you’re nearby, call or text and we’ll confirm availability.</p>
         </div>
 
         <div class="pillbox">
           <div class="eyebrow">Popular service areas</div>
+          <p style="margin:6px 0 10px; font-weight:700"><a href="/fairfax-va/">Fairfax County</a> · <a href="/arlington-va/">Arlington</a> · <a href="/falls-church-va/">Falls Church</a> · <a href="/washington-dc/">Washington, DC</a> · <a href="/montgomery-county-md/">Montgomery County, MD</a></p>
           <div class="pillgrid" id="pillgrid">
             <!-- Short list -->
-            <span class="pill">Fairfax</span>
+            <a class="pill" href="/fairfax-va/">Fairfax</a>
             <span class="pill">McLean</span>
             <span class="pill">Tysons</span>
             <span class="pill">Vienna</span>
@@ -970,9 +510,9 @@
             <span class="pill">Herndon</span>
             <span class="pill">Burke</span>
             <span class="pill">Springfield</span>
-            <span class="pill">Arlington</span>
-            <span class="pill">Falls Church</span>
-            <span class="pill">Washington, DC</span>
+            <a class="pill" href="/arlington-va/">Arlington</a>
+            <a class="pill" href="/falls-church-va/">Falls Church</a>
+            <a class="pill" href="/washington-dc/">Washington, DC</a>
 
             <button class="pill more" type="button" id="toggleCities" aria-expanded="false">Show more cities</button>
 
@@ -1047,7 +587,7 @@
           </details>
           <details>
             <summary>What areas do you serve? <span aria-hidden="true">+</span></summary>
-            <div class="answer">Fairfax County, Arlington, Falls Church, and Washington, DC. If you’re nearby, call or text and we’ll confirm availability.</div>
+            <div class="answer">Fairfax County, Arlington, Falls Church, Washington, DC and Montgomery County, MD, plus parts of Loudoun County. If you’re nearby, call or text and we’ll confirm availability.</div>
           </details>
           <details>
             <summary>Do you offer recurring cleanings? <span aria-hidden="true">+</span></summary>
@@ -1057,6 +597,18 @@
             <summary>How do I get a fast quote? <span aria-hidden="true">+</span></summary>
             <div class="answer">Book online (quick and simple), or call/text (240) 725-4123 for a fast estimate.</div>
           </details>
+                  <details>
+            <summary>What is the difference between deep cleaning and a standard clean? <span aria-hidden="true">+</span></summary>
+            <div class="answer">A recurring visit maintains a home that is already in good shape. A deep cleaning takes longer and goes into more detail, which makes it the right first visit for homes that have not been cleaned recently.</div>
+          </details>
+          <details>
+            <summary>Do you clean Airbnbs and short-term rentals? <span aria-hidden="true">+</span></summary>
+            <div class="answer">Yes. We offer turnover cleaning between guests. Tell us your check-in and check-out windows when you book.</div>
+          </details>
+          <details>
+            <summary>Do you offer move-in and move-out cleaning? <span aria-hidden="true">+</span></summary>
+            <div class="answer">Yes. Move-in and move-out cleaning works best in an empty or nearly empty home. Book online or call/text for a quote.</div>
+          </details>
         </div>
       </section>
 
@@ -1065,15 +617,19 @@
           <div class="footbox">
             <h4>Cleaning Wonder</h4>
             <div style="font-weight:800; color:rgba(11,42,59,.86); margin-bottom:8px;">
-              Luxury maid service and house cleaning across Fairfax County, Arlington, Falls Church & Washington, DC.
+              Luxury maid service and house cleaning across Fairfax County, Arlington, Falls Church, Washington, DC and Montgomery County, MD.
             </div>
             <div class="footlinks">
-              <a href="#services">Services</a>
-              <a href="#about">About</a>
-              <a href="#areas">Areas</a>
-              <a href="#book">Book</a>
-              <a href="#faq">FAQ</a>
+              <a href="/#services">Services</a>
+              <a href="/#about">About</a>
+              <a href="/#areas">Areas</a>
+              <a href="/#book">Book</a>
+              <a href="/#faq">FAQ</a>
             </div>
+            <h4 style="margin-top:14px">Services</h4>
+            <div class="footlinks"><a href="/recurring-maid-service/">Recurring Maid Service</a><a href="/deep-cleaning/">Deep Cleaning</a><a href="/move-out-cleaning/">Move-In / Move-Out Cleaning</a><a href="/airbnb-turnover-cleaning/">Airbnb Turnover Cleaning</a><a href="/apartment-condo-cleaning/">Apartment & Condo Cleaning</a><a href="/luxury-home-cleaning/">Luxury Home Cleaning</a></div>
+            <h4 style="margin-top:14px">Areas</h4>
+            <div class="footlinks"><a href="/fairfax-va/">Fairfax County</a><a href="/arlington-va/">Arlington</a><a href="/falls-church-va/">Falls Church</a><a href="/washington-dc/">Washington, DC</a><a href="/montgomery-county-md/">Montgomery County</a></div>
           </div>
 
           <div class="footbox">
@@ -1082,6 +638,10 @@
               <div><b>Call/Text:</b> <a href="tel:+12407254123">(240) 725-4123</a></div>
               <div><b>Email:</b> <a href="mailto:mycleaningwonder@gmail.com">mycleaningwonder@gmail.com</a></div>
               <div><b>Website:</b> <a href="https://www.mycleaningwonder.com/">www.mycleaningwonder.com</a></div>
+            </div>
+            <div class="footlinks" style="margin-top:10px">
+              <a href="/privacy/">Privacy</a>
+              <a href="/terms/">Terms</a>
             </div>
             <div style="margin-top:10px; font-size:12px; color:rgba(71,85,105,.82);">
               © <span id="yr"></span> Cleaning Wonder. All rights reserved.
